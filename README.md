@@ -1,6 +1,6 @@
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FADADD,50:EAB4D9,100:B79ADB&amp;height=145&amp;section=header" width="100%" alt="" /><a href="https://github.com/xCeline25">
-  <img  src="./Cherry Blossoms Sakura GIF.gif "
-  width="75%"
+  <img  src="./Sky Sakura GIF.gif "
+  width="100%"
   alt="Sakura blossoms"
 />
   <img src="https://readme-typing-svg.demolab.com?font=Parisienne&amp;size=64&amp;duration=2800&amp;repeat=false&amp;color=C04F83&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=105&amp;lines=C%C3%A9line+Saidi" alt="Céline Saidi" />
